@@ -1,5 +1,5 @@
 # Introduction:
-	We developed an application which gives weather report, containing current and hourly forecast of US states and Cities.
+We developed an application which gives weather report, containing current and hourly forecast of US states and Cities.
 ### Features:
 1.	Search by State and City
 2.	View Details like temperature, weather condition, wind speed, pressure, humidity and hourly forecast.
